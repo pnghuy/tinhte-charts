@@ -1,10 +1,11 @@
 {
   "title": "3DMark Solar Bay Extreme",
-  "subtitle": "Điểm càng cao càng tốt · Xiaomi 18 Pro Max: 11,99 FPS",
+  "subtitle": "Điểm càng cao càng tốt",
   "unit": "điểm",
-  "source": "Nguồn: Tinhte.vn đo thực tế",
+  "source": "Nguồn: Tinhte.vn đo thực tế; Xiaomi 17 Ultra: điểm tham khảo, trung vị UL Benchmarks",
 
   "items": [
-    { "name": "Xiaomi 18 Pro Max (Adreno 850)", "value": 1714, "color": "#E53935", "highlight": true }
+    { "name": "Xiaomi 18 Pro Max (Adreno 850)", "value": 1714, "color": "#E53935", "highlight": true },
+    { "name": "Xiaomi 17 Ultra (Adreno 840)", "value": 1040, "color": "#9E9E9E" }
   ]
 }
