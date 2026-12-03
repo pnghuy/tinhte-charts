@@ -1,0 +1,13 @@
+{
+  "title": "Geekbench 7 CPU",
+  "subtitle": "Điểm càng cao càng tốt",
+  "unit": "điểm",
+  "source": "Nguồn: Tinhte.vn đo thực tế",
+
+  "series": ["Đơn nhân", "Đa nhân"],
+  "seriesColors": ["#0088CC", "#6CBE45"],
+
+  "items": [
+    { "name": "Xiaomi 18 Pro Max (Snapdragon 8 Elite Extreme Gen 6)", "values": [2851, 9875], "highlight": true }
+  ]
+}
