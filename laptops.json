@@ -372,5 +372,27 @@
   "review_url": "https://tinhte.vn/thread/danh-gia-tuf-a14-ai-tuf-gaming-a14-2026-khong-con-la-laptop-gaming-don-thuan-nua.4198210/",
   "ram": "64GB",
   "notes": "Điểm tham khảo FA401EA (Ryzen AI Max+ 392, Radeon 8060S). MyFixGuide (https://www.myfixguide.com/asus-tuf-gaming-a14-2026-fa401ea-review/, bản 32GB): R23, CB2024, CB2026, Time Spy, Fire Strike. Moneycontrol (https://www.moneycontrol.com/technology/asus-tuf-gaming-a14-2026-review-built-for-work-ready-for-play-article-13869537.html, bản 64GB): GB6. 91mobiles (https://www.91mobiles.com/reviews/asus-tuf-gaming-a14-2026-review/): Time Spy Extreme, Fire Strike Extreme. Steel Nomad 2076 theo iLLGaming (https://illgaming.net/asus-tuf-gaming-a14-review-2026-ryzen-ai-max-392/, Performance, cắm sạc; Gadgets360 đo 1634), tạm dùng tới khi Tinh tế đo lại. GB7 theo Geekbench Browser (https://browser.geekbench.com/v7/cpu/638057), 1 mẫu, anh xác nhận chạy Windows. Procyon chờ Tinh tế đo."
+ },
+ "asus-tuf-gaming-a14-2026-ryzen-ai-max-plus-392-radeon-8060s-laptop": {
+  "test_date": "2026-12",
+  "tester": "pnghuy",
+  "review_url": "https://tinhte.vn/thread/danh-gia-tuf-a14-ai-tuf-gaming-a14-2026-ai-local-gaming-creator-chiec-may-nay-lam-duoc-het.4198210/",
+  "ram": "64GB",
+  "display": {
+   "size": 14,
+   "resolution": "2560 x 1600",
+   "refresh_hz": 165,
+   "panel": "IPS LCD BOE NE140QDM-NX8",
+   "brightness": 455,
+   "srgb": 98,
+   "adobergb": 75,
+   "dcip3": 76,
+   "deltae": 1.61,
+   "contrast": "1700:1"
+  },
+  "battery": {
+   "wh": 73
+  },
+  "notes": "AI local đo bằng llama.cpp, Q4_K_M, tắt MTP, VRAM cấp 32GB. Decode Qwen3.8 27B ở context 150.000 token khoảng 8 token/s. Điểm CPU/3DMark ở mục -ref là số tham khảo từ web."
  }
 }

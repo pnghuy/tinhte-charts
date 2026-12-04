@@ -1,0 +1,29 @@
+{
+  "title": "AI Local — Tốc độ Prefill",
+  "subtitle": "Qwen3.8 27B · xử lý prompt · càng cao càng tốt",
+  "unit": "token/s",
+  "source": "Nguồn: Tinhte.vn",
+  "items": [
+    {
+      "name": "ASUS TUF Gaming A14 2026 (Radeon 8060S)",
+      "value": 290,
+      "highlight": true,
+      "color": "#E53935"
+    },
+    {
+      "name": "ASUS ProArt P16 (RTX Spark N1X)",
+      "value": 870,
+      "color": "#9E9E9E"
+    },
+    {
+      "name": "NVIDIA DGX Spark (GB10)",
+      "value": 839,
+      "color": "#9E9E9E"
+    },
+    {
+      "name": "Ryzen AI Max+ 395 (Radeon 8060S)",
+      "value": 292,
+      "color": "#9E9E9E"
+    }
+  ]
+}
