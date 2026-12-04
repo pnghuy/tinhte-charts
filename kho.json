@@ -1759,6 +1759,12 @@
     "ai-local-decode-qwen3-8-27b-qwen3-6-35b": [
      11,
      63
+    ],
+    "3dmark-steel-nomad": [
+     2169
+    ],
+    "procyon-office": [
+     7140
     ]
    },
    "type": "laptop"
