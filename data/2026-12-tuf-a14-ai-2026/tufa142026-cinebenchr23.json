@@ -1,0 +1,52 @@
+{
+  "title": "Cinebench R23",
+  "subtitle": "Điểm càng cao càng tốt",
+  "unit": "điểm",
+  "source": "Nguồn: Tinhte.vn tổng hợp",
+  "series": [
+    "Đơn nhân",
+    "Đa nhân"
+  ],
+  "seriesColors": [
+    "#0088CC",
+    "#6CBE45"
+  ],
+  "items": [
+    {
+      "name": "ASUS TUF Gaming A14 2026 (Ryzen AI Max+ 392)",
+      "values": [
+        1958,
+        27669
+      ],
+      "highlight": true
+    },
+    {
+      "name": "ASUS ROG Flow Z13 2025 (Ryzen AI Max+ 395)",
+      "values": [
+        2029,
+        29584
+      ]
+    },
+    {
+      "name": "ASUS TUF Gaming A14 2024 (Ryzen AI 9 HX 370)",
+      "values": [
+        1872,
+        21972
+      ]
+    },
+    {
+      "name": "ASUS TUF Gaming A14 2025 (Ryzen AI 7 350)",
+      "values": [
+        1976,
+        18030
+      ]
+    },
+    {
+      "name": "ASUS TUF Gaming 16 2026 (Core i5-14450HX)",
+      "values": [
+        1838,
+        13881
+      ]
+    }
+  ]
+}

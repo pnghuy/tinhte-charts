@@ -1,0 +1,29 @@
+{
+  "title": "3DMark Time Spy Extreme",
+  "subtitle": "Điểm càng cao càng tốt",
+  "unit": "điểm",
+  "source": "Nguồn: Tinhte.vn tổng hợp",
+  "items": [
+    {
+      "name": "ASUS TUF Gaming A14 2026 (Radeon 8060S)",
+      "value": 5200,
+      "highlight": true,
+      "color": "#E53935"
+    },
+    {
+      "name": "ASUS TUF Gaming A14 2025 (RTX 5060)",
+      "value": 5709,
+      "color": "#9E9E9E"
+    },
+    {
+      "name": "ASUS TUF Gaming A14 2024 (RTX 4060 100W)",
+      "value": 5183,
+      "color": "#9E9E9E"
+    },
+    {
+      "name": "ASUS TUF Gaming 16 2026 (RTX 5050 85W)",
+      "value": 4266,
+      "color": "#9E9E9E"
+    }
+  ]
+}

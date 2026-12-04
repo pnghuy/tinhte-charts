@@ -1,0 +1,38 @@
+{
+  "title": "Cinebench 2026",
+  "subtitle": "Điểm càng cao càng tốt",
+  "unit": "điểm",
+  "source": "Nguồn: Tinhte.vn tổng hợp",
+  "series": [
+    "Đơn nhân",
+    "Đa nhân"
+  ],
+  "seriesColors": [
+    "#0088CC",
+    "#6CBE45"
+  ],
+  "items": [
+    {
+      "name": "ASUS TUF Gaming A14 2026 (Ryzen AI Max+ 392)",
+      "values": [
+        616,
+        5768
+      ],
+      "highlight": true
+    },
+    {
+      "name": "ASUS TUF Gaming 16 2026 (Core i5-14450HX)",
+      "values": [
+        422,
+        3392
+      ]
+    },
+    {
+      "name": "ASUS TUF Gaming A14 2025 (Ryzen AI 7 350)",
+      "values": [
+        395,
+        3160
+      ]
+    }
+  ]
+}

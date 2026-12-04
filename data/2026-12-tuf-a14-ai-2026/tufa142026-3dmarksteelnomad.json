@@ -1,0 +1,24 @@
+{
+  "title": "3DMark Steel Nomad",
+  "subtitle": "Điểm càng cao càng tốt",
+  "unit": "điểm",
+  "source": "Nguồn: Tinhte.vn tổng hợp",
+  "items": [
+    {
+      "name": "ASUS TUF Gaming A14 2026 (Radeon 8060S)",
+      "value": 2076,
+      "highlight": true,
+      "color": "#E53935"
+    },
+    {
+      "name": "ASUS TUF Gaming A14 2025 (RTX 5060)",
+      "value": 2678,
+      "color": "#9E9E9E"
+    },
+    {
+      "name": "ASUS ROG Flow Z13 2025 (Radeon 8060S)",
+      "value": 1895,
+      "color": "#9E9E9E"
+    }
+  ]
+}
