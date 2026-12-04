@@ -352,5 +352,25 @@
  },
  "tuf-a14-ryzen-7-350-radeon-8060s-laptop": {
    "notes": "GB6 đa nhân 12693 là điểm tham khảo Tom's Guide (https://www.tomsguide.com/computing/gaming-laptops/asus-tuf-gaming-a14-2025-review, bản FA401KM Ryzen AI 7 350 + RTX 5060). Số cũ 7963 nhập nhầm từ PCMark 10. GPU RTX 5060 suy ra từ cấu hình FA401KM (chart bài ghi nhầm Radeon 8060S); id cũ còn chữ radeon-8060s."
+ },
+ "asus-tuf-gaming-16-2026-core-i5-14450hx-rtx-5050-85w-laptop-ref": {
+  "review_url": "https://tinhte.vn/thread/danh-gia-asus-tuf-gaming-16-tan-nhiet-ngon-yen-tinh-thiet-ke-moi-dep-hon.4172356/",
+  "ram": "16GB",
+  "notes": "Điểm tham khảo FX610JH (i5-14450HX, RTX 5050 85W). Notebookcheck (https://www.notebookcheck.net/Budget-laptop-with-RTX-5050-Asus-TUF-Gaming-16-review.1445346.0.html): R23, CB2024, GB6 6.7, Time Spy, Fire Strike, PCMark 10. 91mobiles (https://www.91mobiles.com/reviews/asus-tuf-gaming-16-fx610jh-2026-review/amp/): CB2026, Time Spy Extreme, Fire Strike Extreme/Ultra. Smartprix (https://www.smartprix.com/bytes/asus-tuf-gaming-16-2026-review-is-it-the-most-sensible-rtx-5050-gaming-laptop-for-under-%E2%82%B92-lakh/): GB7 chế độ Performance."
+ },
+ "asus-tuf-gaming-a14-2025-ryzen-ai-7-350-rtx-5060-laptop-ref": {
+  "review_url": "https://tinhte.vn/thread/asus-tuf-gaming-a14-can-bang-ca-hieu-nang-cau-hinh-dang-ve-lan-kich-thuoc.4074353/",
+  "ram": "32GB",
+  "notes": "Điểm tham khảo FA401KM (Ryzen AI 7 350, RTX 5060). HKEPC (hkepc.com/24558, bản 32GB, Turbo CPU 80W): R23, CB2024, Procyon Office/Photo, 3DMark, PCMark 10. Tom's Guide (https://www.tomsguide.com/computing/gaming-laptops/asus-tuf-gaming-a14-2025-review, bản 16GB): GB6. GB7 lấy từ Geekbench Browser (https://browser.geekbench.com/v7/cpu/696971, Turbo), chưa có review nào chạy."
+ },
+ "asus-tuf-gaming-a14-2024-ryzen-ai-9-hx-370-rtx-4060-100w-laptop-ref": {
+  "review_url": "https://tinhte.vn/thread/asus-tuf-gaming-a14-2024-laptop-gaming-14-inch-mong-nhe-nhung-rat-manh.3951553/",
+  "ram": "32GB",
+  "notes": "Điểm tham khảo FA401UV (Ryzen AI 9 HX 370, RTX 4060 100W). Gadget Pilipinas (https://www.gadgetpilipinas.net/2024/09/asus-tuf-gaming-a14-laptop-review/, Turbo): CB2024, GB6, Time Spy, Fire Strike. Gadgets360 (https://www.gadgets360.com/laptops/reviews/asus-tuf-gaming-a14-review-6747416, 32GB): R23, PCMark 10. 91mobiles (https://www.91mobiles.com/reviews/asus-tuf-gaming-a14-2026-review/): Time Spy Extreme, Fire Strike Extreme. Tom's Guide (https://www.tomsguide.com/computing/laptops/asus-tuf-gaming-a14-review): Fire Strike Ultra, Port Royal. TweakTown (https://www.tweaktown.com/reviews/10977/asus-rog-zephyrus-g16-strix-point-apu-rtx-4070-laptop-gpu-gaming/index.html): Speed Way. Steel Nomad chưa nhập vì các nguồn mâu thuẫn (2029–2569)."
+ },
+ "asus-tuf-gaming-a14-2026-ryzen-ai-max-plus-392-radeon-8060s-laptop-ref": {
+  "review_url": "https://tinhte.vn/thread/danh-gia-tuf-a14-ai-tuf-gaming-a14-2026-khong-con-la-laptop-gaming-don-thuan-nua.4198210/",
+  "ram": "64GB",
+  "notes": "Điểm tham khảo FA401EA (Ryzen AI Max+ 392, Radeon 8060S). MyFixGuide (https://www.myfixguide.com/asus-tuf-gaming-a14-2026-fa401ea-review/, bản 32GB): R23, CB2024, CB2026, Time Spy, Fire Strike. Moneycontrol (https://www.moneycontrol.com/technology/asus-tuf-gaming-a14-2026-review-built-for-work-ready-for-play-article-13869537.html, bản 64GB): GB6. 91mobiles (https://www.91mobiles.com/reviews/asus-tuf-gaming-a14-2026-review/): Time Spy Extreme, Fire Strike Extreme. Steel Nomad 2076 theo iLLGaming (https://illgaming.net/asus-tuf-gaming-a14-review-2026-ryzen-ai-max-392/, Performance, cắm sạc; Gadgets360 đo 1634), tạm dùng tới khi Tinh tế đo lại. GB7 theo Geekbench Browser (https://browser.geekbench.com/v7/cpu/638057), 1 mẫu, anh xác nhận chạy Windows. Procyon chờ Tinh tế đo."
  }
 }
