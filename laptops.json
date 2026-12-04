@@ -394,6 +394,6 @@
   "battery": {
    "wh": 73
   },
-  "notes": "AI local đo bằng llama.cpp, Q4_K_M, tắt MTP, VRAM cấp 32GB. Decode Qwen3.8 27B ở context 150.000 token khoảng 8 token/s. Điểm CPU/3DMark ở mục -ref là số tham khảo từ web."
+  "notes": "AI local đo bằng llama.cpp, Q4_K_M, tắt MTP, VRAM cấp 32GB. Decode Qwen3.8 27B ở context 150.000 token khoảng 8 token/s. Procyon AI Text Generation chạy ONNXRuntime-DirectML 1.20.1 (GPU). Điểm CPU/3DMark ở mục -ref là số tham khảo từ web."
  }
 }
