@@ -1702,6 +1702,43 @@
     ]
    },
    "type": "laptop"
+  },
+  "asus-tuf-gaming-a14-2026-ryzen-ai-max-plus-392-radeon-8060s-laptop-ref": {
+   "cpu": "Ryzen AI Max+ 392",
+   "gpu": "Radeon 8060S",
+   "measured": false,
+   "name": "ASUS TUF Gaming A14 2026",
+   "scores": {
+    "cinebench-r23": [
+     1958,
+     27669
+    ],
+    "cinebench-2024": [
+     110,
+     1371
+    ],
+    "cinebench-2026": [
+     616,
+     5768
+    ],
+    "geekbench-6": [
+     2902,
+     18017
+    ],
+    "3dmark-time-spy": [
+     10963
+    ],
+    "3dmark-time-spy-extreme": [
+     5200
+    ],
+    "3dmark-fire-strike": [
+     25116
+    ],
+    "3dmark-fire-strike-extreme": [
+     12205
+    ]
+   },
+   "type": "laptop"
   }
  }
 }
