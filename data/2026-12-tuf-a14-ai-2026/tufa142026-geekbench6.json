@@ -1,0 +1,45 @@
+{
+  "title": "Geekbench 6",
+  "subtitle": "Điểm càng cao càng tốt",
+  "unit": "điểm",
+  "source": "Nguồn: Tinhte.vn tổng hợp",
+  "series": [
+    "Đơn nhân",
+    "Đa nhân"
+  ],
+  "seriesColors": [
+    "#0088CC",
+    "#6CBE45"
+  ],
+  "items": [
+    {
+      "name": "ASUS TUF Gaming A14 2026 (Ryzen AI Max+ 392)",
+      "values": [
+        2902,
+        18017
+      ],
+      "highlight": true
+    },
+    {
+      "name": "ASUS TUF Gaming A14 2024 (Ryzen AI 9 HX 370)",
+      "values": [
+        2848,
+        13507
+      ]
+    },
+    {
+      "name": "ASUS TUF Gaming A14 2025 (Ryzen AI 7 350)",
+      "values": [
+        2810,
+        12693
+      ]
+    },
+    {
+      "name": "ASUS TUF Gaming 16 2026 (Core i5-14450HX)",
+      "values": [
+        2546,
+        12068
+      ]
+    }
+  ]
+}
