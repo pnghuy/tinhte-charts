@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-27",
+ "updated": "2026-12-04",
  "note": "Kho máy so sánh của Tinhte Chart Studio. Chart Studio đọc/ghi file này qua GitHub. Sửa tay thì giữ đúng format.",
  "tests": {
   "ai-local-decode-qwen3-8-27b-qwen3-6-35b": {
@@ -1549,6 +1549,156 @@
     ],
     "3dmark-steel-nomad": [
      1895
+    ]
+   },
+   "type": "laptop"
+  },
+  "asus-tuf-gaming-16-2026-core-i5-14450hx-rtx-5050-85w-laptop-ref": {
+   "cpu": "Core i5-14450HX",
+   "gpu": "RTX 5050 85W",
+   "measured": false,
+   "name": "ASUS TUF Gaming 16 2026",
+   "scores": {
+    "cinebench-r23": [
+     1838,
+     13881
+    ],
+    "cinebench-2024": [
+     108,
+     719
+    ],
+    "cinebench-2026": [
+     422,
+     3392
+    ],
+    "geekbench-6": [
+     2546,
+     12068
+    ],
+    "geekbench-7": [
+     2121,
+     10855
+    ],
+    "3dmark-time-spy": [
+     8648
+    ],
+    "3dmark-time-spy-extreme": [
+     4266
+    ],
+    "3dmark-fire-strike": [
+     20110
+    ],
+    "3dmark-fire-strike-extreme": [
+     11433
+    ],
+    "3dmark-fire-strike-ultra": [
+     5615
+    ],
+    "pcmark-10": [
+     7292
+    ]
+   },
+   "type": "laptop"
+  },
+  "asus-tuf-gaming-a14-2025-ryzen-ai-7-350-rtx-5060-laptop-ref": {
+   "cpu": "Ryzen AI 7 350",
+   "gpu": "RTX 5060",
+   "measured": false,
+   "name": "ASUS TUF Gaming A14 2025",
+   "scores": {
+    "cinebench-r23": [
+     1976,
+     18030
+    ],
+    "cinebench-2024": [
+     115,
+     953
+    ],
+    "geekbench-6": [
+     2878,
+     12693
+    ],
+    "geekbench-7": [
+     2625,
+     13905
+    ],
+    "procyon-office": [
+     7823
+    ],
+    "procyon-photo": [
+     7837
+    ],
+    "3dmark-time-spy": [
+     11927
+    ],
+    "3dmark-time-spy-extreme": [
+     5709
+    ],
+    "3dmark-fire-strike": [
+     28460
+    ],
+    "3dmark-fire-strike-extreme": [
+     14812
+    ],
+    "3dmark-fire-strike-ultra": [
+     7477
+    ],
+    "3dmark-steel-nomad": [
+     2678
+    ],
+    "3dmark-port-royal": [
+     6604
+    ],
+    "3dmark-speed-way": [
+     2944
+    ],
+    "pcmark-10": [
+     8748
+    ]
+   },
+   "type": "laptop"
+  },
+  "asus-tuf-gaming-a14-2024-ryzen-ai-9-hx-370-rtx-4060-100w-laptop-ref": {
+   "cpu": "Ryzen AI 9 HX 370",
+   "gpu": "RTX 4060 100W",
+   "measured": false,
+   "name": "ASUS TUF Gaming A14 2024",
+   "scores": {
+    "cinebench-r23": [
+     1872,
+     21972
+    ],
+    "cinebench-2024": [
+     116,
+     1198
+    ],
+    "geekbench-6": [
+     2848,
+     13507
+    ],
+    "3dmark-time-spy": [
+     10521
+    ],
+    "3dmark-time-spy-extreme": [
+     5183
+    ],
+    "3dmark-fire-strike": [
+     23959
+    ],
+    "3dmark-fire-strike-extreme": [
+     11981
+    ],
+    "3dmark-fire-strike-ultra": [
+     5626
+    ],
+    "3dmark-port-royal": [
+     5299
+    ],
+    "3dmark-speed-way": [
+     2801
+    ],
+    "pcmark-10": [
+     8165
     ]
    },
    "type": "laptop"
