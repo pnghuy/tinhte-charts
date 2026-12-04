@@ -5,7 +5,8 @@
    "test_date": "2026-11",
    "show": true,
    "review_url": "https://tinhte.vn/thread/danh-gia-asus-proart-p16-rtx-spark-n1x-khi-nvidia-bat-dau-viet-lai-dinh-nghia-ve-may-tinh-ca-nhan.4192385/",
-   "ram": "128GB"
+   "ram": "128GB",
+   "notes": "AI local đo bằng llama.cpp, Q4_K_M, tắt MTP, VRAM cấp 64GB."
  },
  "asus-vivobook-s16-snapdragon-x-laptop": {
    "test_date": "2026-10",
