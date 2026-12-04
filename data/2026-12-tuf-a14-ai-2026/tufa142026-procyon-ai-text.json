@@ -1,0 +1,28 @@
+{
+  "title": "UL Procyon AI Text Generation",
+  "subtitle": "ASUS TUF Gaming A14 2026 (Radeon 8060S) · điểm càng cao càng tốt",
+  "unit": "điểm",
+  "source": "Nguồn: Tinhte.vn đo thực tế",
+  "items": [
+    {
+      "name": "Phi-3.5",
+      "value": 1002,
+      "color": "#E53935"
+    },
+    {
+      "name": "Mistral 7B",
+      "value": 954,
+      "color": "#E53935"
+    },
+    {
+      "name": "Llama 3.1",
+      "value": 871,
+      "color": "#E53935"
+    },
+    {
+      "name": "Llama 3.2",
+      "value": 966,
+      "color": "#E53935"
+    }
+  ]
+}

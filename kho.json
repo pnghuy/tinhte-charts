@@ -80,6 +80,18 @@
    "sub": "Điểm càng cao càng tốt",
    "title": "PCMark 10 Applications",
    "unit": "điểm"
+  },
+  "procyon-ai-text-generation": {
+   "cat": "gpu",
+   "series": [
+    "Phi-3.5",
+    "Mistral 7B",
+    "Llama 3.1",
+    "Llama 3.2"
+   ],
+   "sub": "Điểm càng cao càng tốt",
+   "title": "UL Procyon AI Text Generation",
+   "unit": "điểm"
   }
  },
  "devices": {
@@ -1765,6 +1777,12 @@
     ],
     "procyon-office": [
      7140
+    ],
+    "procyon-ai-text-generation": [
+     1002,
+     954,
+     871,
+     966
     ]
    },
    "type": "laptop"
