@@ -1736,6 +1736,13 @@
     ],
     "3dmark-fire-strike-extreme": [
      12205
+    ],
+    "3dmark-steel-nomad": [
+     2076
+    ],
+    "geekbench-7": [
+     2674,
+     23706
     ]
    },
    "type": "laptop"
