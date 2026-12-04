@@ -80,6 +80,18 @@
    "sub": "Điểm càng cao càng tốt",
    "title": "PCMark 10 Applications",
    "unit": "điểm"
+  },
+  "procyon-ai-text-generation": {
+   "cat": "gpu",
+   "series": [
+    "Phi-3.5 mini",
+    "Mistral 7B",
+    "Llama 3.1 8B",
+    "Llama 2 13B"
+   ],
+   "sub": "Điểm càng cao càng tốt",
+   "title": "UL Procyon AI Text Generation",
+   "unit": "điểm"
   }
  },
  "devices": {
@@ -1759,6 +1771,18 @@
     "ai-local-decode-qwen3-8-27b-qwen3-6-35b": [
      11,
      63
+    ],
+    "3dmark-steel-nomad": [
+     2169
+    ],
+    "procyon-office": [
+     7140
+    ],
+    "procyon-ai-text-generation": [
+     1002,
+     954,
+     871,
+     966
     ]
    },
    "type": "laptop"

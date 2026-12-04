@@ -1,0 +1,19 @@
+{
+  "title": "UL Procyon Office Productivity",
+  "subtitle": "Điểm càng cao càng tốt",
+  "unit": "điểm",
+  "source": "Nguồn: Tinhte.vn tổng hợp",
+  "items": [
+    {
+      "name": "ASUS TUF Gaming A14 2026 (Ryzen AI Max+ 392)",
+      "value": 7140,
+      "highlight": true,
+      "color": "#E53935"
+    },
+    {
+      "name": "ASUS TUF Gaming A14 2025 (Ryzen AI 7 350)",
+      "value": 7823,
+      "color": "#9E9E9E"
+    }
+  ]
+}

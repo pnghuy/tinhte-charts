@@ -1,0 +1,28 @@
+{
+  "title": "UL Procyon AI Text Generation",
+  "subtitle": "ASUS TUF Gaming A14 2026 (Radeon 8060S) · ONNX Runtime DirectML 1.20.1 · điểm càng cao càng tốt",
+  "unit": "điểm",
+  "source": "Nguồn: Tinhte.vn đo thực tế",
+  "items": [
+    {
+      "name": "Phi-3.5 mini",
+      "value": 1002,
+      "color": "#E53935"
+    },
+    {
+      "name": "Mistral 7B",
+      "value": 954,
+      "color": "#E53935"
+    },
+    {
+      "name": "Llama 3.1 8B",
+      "value": 871,
+      "color": "#E53935"
+    },
+    {
+      "name": "Llama 2 13B",
+      "value": 966,
+      "color": "#E53935"
+    }
+  ]
+}
