@@ -1786,6 +1786,36 @@
     ]
    },
    "type": "laptop"
+  },
+  "msi-ge66-raider-core-i7-10750h-rtx-2070-laptop": {
+   "cpu": "Core i7-10750H",
+   "gpu": "RTX 2070",
+   "measured": true,
+   "name": "MSI GE66 Raider",
+   "scores": {
+    "cinebench-r20": [
+     452,
+     3237
+    ],
+    "cinebench-r15": [
+     177,
+     1288
+    ]
+   },
+   "type": "laptop"
+  },
+  "msi-gp66-leopard-core-i7-10870h-rtx-3060-laptop": {
+   "cpu": "Core i7-10870H",
+   "gpu": "RTX 3060",
+   "measured": true,
+   "name": "MSI GP66 Leopard",
+   "scores": {
+    "cinebench-r20": [
+     455,
+     3948
+    ]
+   },
+   "type": "laptop"
   }
  }
 }
