@@ -289,7 +289,8 @@
  "dell-precision-5750-core-i7-10750h-quadro-rtx-3000-max-q-laptop": {
    "test_date": "2020-08",
    "tester": "bk9sw",
-   "review_url": "https://tinhte.vn/thread/trai-nghiem-so-precision-5550-vs-5750-cung-cpu-nhung-khac-tan-nhiet-khac-hieu-nang-rtx-3000-manh.3173338/"
+   "review_url": "https://tinhte.vn/thread/trai-nghiem-so-precision-5550-vs-5750-cung-cpu-nhung-khac-tan-nhiet-khac-hieu-nang-rtx-3000-manh.3173338/",
+   "battery": {"wh": 97}
  },
  "hp-envy-15-2020-core-i7-10750h-gtx-1660-ti-laptop": {
    "test_date": "2020-12",
@@ -395,5 +396,30 @@
    "wh": 73
   },
   "notes": "AI local đo bằng llama.cpp, Q4_K_M, tắt MTP, VRAM cấp 32GB. Decode Qwen3.8 27B ở context 150.000 token khoảng 8 token/s. Procyon AI Text Generation chạy ONNXRuntime-DirectML 1.20.1 (GPU). Điểm CPU/3DMark ở mục -ref là số tham khảo từ web."
+ },
+ "msi-ge66-raider-core-i7-10750h-rtx-2070-laptop": {
+   "test_date": "2020-06",
+   "tester": "bk9sw",
+   "review_url": "https://tinhte.vn/thread/trai-nghiem-msi-ge66-raider-thiet-ke-moi-hieu-nang-tot-gia-55-trieu.3151918/",
+   "ram": "16GB",
+   "display": {
+     "size": 15.6,
+     "resolution": "1920 x 1080",
+     "refresh_hz": 240,
+     "panel": "IPS",
+     "brightness": 300,
+     "srgb": 90,
+     "adobergb": 65,
+     "contrast": "1000:1"
+   },
+   "battery": {
+     "wh": 99.9
+   },
+   "notes": "R20 3237/452 là lần chạy cao nhất (chế độ Turbo + Cooler Boost), cũng là số bk9sw dùng khi so sánh ở bài MSI Bravo 15. R15 1288/177 là lần cao nhất trong 5 lần chạy ở Extreme Performance; không dùng 1319 vì chart theo chế độ trong bài bị lặp số giữa R15 và Time Spy CPU."
+ },
+ "msi-gp66-leopard-core-i7-10870h-rtx-3060-laptop": {
+   "test_date": "2020-12",
+   "tester": "bk9sw",
+   "notes": "Không tìm thấy bài riêng; điểm lấy từ chart so sánh trong bài HP Envy 15 2020 (https://tinhte.vn/thread/x.3232955/). Chart bài MSI Alpha 15 có lần đo khác ở 67 W: R20 3572/442, R15 1580/184; kho giữ số không giới hạn điện như các máy khác."
  }
 }
