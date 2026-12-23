@@ -1,7 +1,8 @@
 {
  "_note": "Thông tin thêm cho web Tinh tế Laptop Lab, khoá là id máy trong kho.json. Điểm benchmark vẫn nằm trong kho.json. Mẫu đầy đủ các trường (màn hình, pin, link bài, ảnh…): templates/sample-laptop-metadata.json trong repo pnghuy/PC-data-manager. \"hidden\": true để ẩn thẻ máy; \"show\": true để hiện thẻ cho máy chỉ có số tham khảo.",
- "acer-nitro-propanel-anv16-core-5-205h-rtx-3050-65w-laptop": {"test_date": "2026-11", "tester": "pnghuy", "ram": "16GB"},
+ "acer-nitro-propanel-anv16-core-5-205h-rtx-3050-65w-laptop": {"image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/11/9139071_review-Acer-Nitro-ProPanel-ANV16-pnghuy-01.jpg", "test_date": "2026-11", "tester": "pnghuy", "ram": "16GB"},
  "asus-proart-p16-rtx-spark-n1x-laptop-ref": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/11/9134686_Review-ASUS-ProArt-P16-RTX-Spark-pnghuy-15.jpg",
    "test_date": "2026-11",
    "show": true,
    "review_url": "https://tinhte.vn/thread/danh-gia-asus-proart-p16-rtx-spark-n1x-khi-nvidia-bat-dau-viet-lai-dinh-nghia-ve-may-tinh-ca-nhan.4192385/",
@@ -9,6 +10,7 @@
    "notes": "AI local đo bằng llama.cpp, Q4_K_M, tắt MTP, VRAM cấp 64GB."
  },
  "asus-vivobook-s16-snapdragon-x-laptop": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/10/9109307_tinhte-huy-trai-nghiem-laptop-ASUS-Vivobook-S5608QA-2026-20.jpg",
    "test_date": "2026-10",
    "review_url": "https://tinhte.vn/thread/danh-gia-asus-vivobook-s16-s5608qa-26-trieu-cho-chiec-may-nay-thi-qua-ngon.4182508/",
    "ram": "16GB",
@@ -20,39 +22,47 @@
    }
  },
  "zenbook-14-ux3480aa-core-ultra-9-386h-intel-graphics-4-xe3-laptop": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/10/9119364_tinhte-huy-laptop-ASUS-Zenbook-UX3480AA-10.jpg",
    "test_date": "2026-10",
    "review_url": "https://tinhte.vn/thread/danh-gia-asus-zenbook-14-oled-ux3480aa-2026-zenbook-da-lot-xac-hoan-toan.4186762/",
    "battery": {
      "wh": 70
    }
  },
- "hp-omnibook-x-flip-14-ultra-5-325-intel-graphics-4-xe3-laptop": {"test_date": "2026-10"},
+ "hp-omnibook-x-flip-14-ultra-5-325-intel-graphics-4-xe3-laptop": {"image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/10/9115361_tinhte-huy-Laptop-HP-OmniBook-X-Flip-18.jpg", "test_date": "2026-10"},
  "zenbook-a16-snapdragon-x2-elite-extreme-adreno-x2-90-laptop": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/09/9089974_review-asus-zenbook-A16-pnghuy-tinhte-08.jpg",
    "test_date": "2026-08",
    "review_url": "https://tinhte.vn/thread/danh-gia-asus-zenbook-a16-chip-manh-nhat-cua-qualcomm-tren-laptop-van-bi-phan-mem-kim-ham.4174373/",
    "ram": "24GB"
  },
  "acer-nitro-propanel-rtx-3050-65w-laptop": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/07/9056498_tinhte-huy-Acer-Nitro-ProPanel-ANV15-52-72BM-13.jpg",
    "test_date": "2026-08",
    "review_url": "https://tinhte.vn/thread/back-to-school-danh-gia-acer-nitro-propanel-laptop-gaming-quoc-dan-quay-lai-va-co-loi-hai-hon.4158616/"
  },
  "acer-nitro-propanel-rtx-4050-75w-laptop": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/07/9056498_tinhte-huy-Acer-Nitro-ProPanel-ANV15-52-72BM-13.jpg",
    "test_date": "2026-08",
    "review_url": "https://tinhte.vn/thread/back-to-school-danh-gia-acer-nitro-propanel-laptop-gaming-quoc-dan-quay-lai-va-co-loi-hai-hon.4158616/"
  },
  "acer-nitro-propanel-rtx-5050-75w-laptop": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/07/9056498_tinhte-huy-Acer-Nitro-ProPanel-ANV15-52-72BM-13.jpg",
    "test_date": "2026-08",
    "review_url": "https://tinhte.vn/thread/back-to-school-danh-gia-acer-nitro-propanel-laptop-gaming-quoc-dan-quay-lai-va-co-loi-hai-hon.4158616/"
  },
  "acer-nitro-propanel-core-7-240h-laptop": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/07/9056498_tinhte-huy-Acer-Nitro-ProPanel-ANV15-52-72BM-13.jpg",
    "test_date": "2026-08",
    "review_url": "https://tinhte.vn/thread/back-to-school-danh-gia-acer-nitro-propanel-laptop-gaming-quoc-dan-quay-lai-va-co-loi-hai-hon.4158616/"
  },
  "acer-nitro-propanel-core-i5-13420h-laptop": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/07/9056498_tinhte-huy-Acer-Nitro-ProPanel-ANV15-52-72BM-13.jpg",
    "test_date": "2026-08",
    "review_url": "https://tinhte.vn/thread/back-to-school-danh-gia-acer-nitro-propanel-laptop-gaming-quoc-dan-quay-lai-va-co-loi-hai-hon.4158616/"
  },
  "strix-scar-18-2026-core-ultra-9-290hx-plus-rtx-5090-175w-laptop": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/07/9068569_review-rog-strix-scar-18-2026-pnghuy-tinhte-38.jpg",
    "test_date": "2026-07",
    "review_url": "https://tinhte.vn/thread/danh-gia-asus-rog-strix-scar-18-2026-laptop-manh-nhat-cua-rog-nang-cap-ram-va-ssd-cuc-de.4164328/",
    "battery": {
@@ -60,6 +70,7 @@
    }
  },
  "thinkpad-x1-carbon-gen-14-ultra-x7-368h-laptop": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/07/9062503_review-lenovo-thinkpad-x1-carbon-gen14-pnghuy-12.jpg",
    "test_date": "2026-07",
    "review_url": "https://tinhte.vn/thread/danh-gia-lenovo-thinkpad-x1-carbon-gen-14-quiet-luxury.4159926/",
    "ram": "64GB",
@@ -74,6 +85,7 @@
    }
  },
  "zephyrus-duo-ultra-9-386h-rtx-5090-150w-laptop": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/07/9053367_tinhte-huy-asus-ROG-Zephyrus-Duo-2026-20.jpg",
    "test_date": "2026-07",
    "review_url": "https://tinhte.vn/thread/danh-gia-asus-zephyrus-duo-2-man-hinh-200-trieu-ban-can-gi-o-no.4156681/",
    "battery": {
@@ -82,11 +94,13 @@
    "notes": "GB6 đa nhân 17015 là điểm tham khảo XDA (https://www.xda-developers.com/review-asus-zephyrus-duo-2026/); tbreak đo 17029. Số cũ 9568 nhập nhầm từ PCMark 10."
  },
  "expertbook-ultra-ultra-x7-358h-intel-arc-b390-laptop": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/05/9027946_tinhte-huy-tren-tay-laptop-ASUS-ExpertBook-Ultra-20.jpg",
    "review_url": "https://tinhte.vn/thread/danh-gia-asus-expertbook-ultra-day-co-the-la-chiec-ultrabook-end-game-ma-ban-dang-tim-kiem.4145110/",
    "test_date": "2026-05",
    "ram": "32GB"
  },
  "zenbook-a14-snapdragon-x2-elite-laptop": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/06/9038176_tinhte-huy-laptop-ASUS-Zenbook-A14-UX3407-14.jpg",
    "review_url": "https://tinhte.vn/thread/danh-gia-asus-zenbook-a14-hieu-nang-ngon-may-rat-nhe-nhung-co-2-diem-anh-em-can-luu-y.4150307/",
    "test_date": "2026-06",
    "battery": {
@@ -94,6 +108,7 @@
    }
  },
  "macbook-neo-laptop": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/05/9016748_review-macbook-Neo-tinhte-pnghuy_16_Medium.png",
    "test_date": "2026-03",
    "tester": "pnghuy",
    "review_url": "https://tinhte.vn/thread/danh-gia-macbook-neo-dung-fomo-hay-tinh-tao.4133427/",
@@ -114,6 +129,7 @@
    }
  },
  "crosshair-16-max-hx-core-ultra-9-290hx-plus-laptop": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/07/9063063_tinhte-huy-tren-tay-laptop-MSI-Crosshair-16-Max-24.jpg",
    "test_date": "2026-07",
    "tester": "pnghuy",
    "review_url": "https://tinhte.vn/thread/tren-tay-msi-crosshair-16-max-hx-2026-man-hinh-rat-dep-rtx-5070-12gb-tan-nhiet-ngon.4160947/",
@@ -131,6 +147,7 @@
    }
  },
  "asus-zenbook-s-14-2026-ultra-9-386h-laptop": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/04/9002595_tinhte-huy-laptop-ASUS-Zenbook-S14-OLED-6.jpg",
    "test_date": "2026-04",
    "tester": "pnghuy",
    "review_url": "https://tinhte.vn/thread/danh-gia-asus-zenbook-s14-oled-2026-manh-hon-don-gian-hon-pin-van-tuyet-voi.4124647/",
@@ -139,6 +156,7 @@
    }
  },
  "msi-ge76-raider-core-i9-12900hk-rtx-3080-ti-laptop": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2022/08/6090239_017_GE76_Raider_5.jpg",
    "test_date": "2022-08",
    "tester": "bk9sw",
    "review_url": "https://tinhte.vn/thread/trai-nghiem-core-i9-12900hk-tren-ge76-raider-cpu-laptop-gio-qua-manh.3553640/",
@@ -153,6 +171,7 @@
    }
  },
  "razer-blade-15-2022-core-i7-12800h-rtx-3080-ti-110w-laptop": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2022/09/6130610_tinhte_razer_blade_15_10.jpg",
    "test_date": "2022-09",
    "tester": "bk9sw",
    "review_url": "https://tinhte.vn/thread/danh-gia-bo-doi-razer-blade-14-amd-va-blade-15-intel-the-he-moi.3566931/",
@@ -167,6 +186,7 @@
    }
  },
  "razer-blade-14-2022-ryzen-9-6900hx-rtx-3080-ti-100w-laptop": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2022/09/6130606_tinhte_razer_blade_14_11.jpg",
    "test_date": "2022-09",
    "tester": "bk9sw",
    "review_url": "https://tinhte.vn/thread/danh-gia-bo-doi-razer-blade-14-amd-va-blade-15-intel-the-he-moi.3566931/",
@@ -182,6 +202,7 @@
    }
  },
  "msi-alpha-15-ryzen-7-5800h-rx-6600m-laptop": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2021/10/5683719_tinhte_msi_alpha_15_13.jpg",
    "test_date": "2021-10",
    "tester": "bk9sw",
    "review_url": "https://tinhte.vn/thread/danh-gia-msi-alpha-15-mot-chiec-may-dat-chuan-amd-advantage-manh-me-rat-dang-de-xai.3414205/",
@@ -199,6 +220,7 @@
    }
  },
  "msi-pulse-gl66-core-i7-11800h-rtx-3050-ti-60w-laptop": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2021/08/5616988_tinhte_msi_pulse_gl66_22.jpg",
    "test_date": "2021-08",
    "tester": "bk9sw",
    "review_url": "https://tinhte.vn/thread/danh-gia-msi-pulse-gl66-rtx-3050-ti-se-cho-anh-em-choi-game-tot-toi-dau.3392897/",
@@ -215,6 +237,7 @@
    }
  },
  "msi-bravo-15-ryzen-5-4600h-rx-5300m-laptop": {
+   "image_url": "https://tinhte2.tinhte.vn/2020/06/5053406_MSI_Bravo_15_21.jpg",
    "test_date": "2020-06",
    "tester": "bk9sw",
    "review_url": "https://tinhte.vn/thread/trai-nghiem-msi-bravo-15-chiec-laptop-7nm-voi-ryzen-4000-6-nhan-rx-5300m-hieu-nang-gia-qua-tot.3150171/",
@@ -231,6 +254,7 @@
    }
  },
  "hp-zbook-firefly-14-g8-core-i5-1135g7-t500-laptop": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2022/12/6236138_tinhte_HP_Zbook_Firefly_14_G8_17.jpg",
    "test_date": "2022-12",
    "tester": "bk9sw",
    "review_url": "https://tinhte.vn/thread/hp-zbook-firefly-14-g8-chiec-may-tram-di-dong-nho-gon-rat-dang-xai.3603288/",
@@ -250,6 +274,7 @@
    }
  },
  "asus-rog-zephyrus-m15-core-i7-10750h-gtx-1660-ti-laptop": {
+   "image_url": "https://tinhte2.tinhte.vn/2020/10/5191129_tinhte_zephyrusm15-12.jpg",
    "test_date": "2020-10",
    "tester": "bk9sw",
    "review_url": "https://tinhte.vn/thread/danh-gia-asus-rog-zephyrus-m15-chiec-laptop-gaming-mong-ma-minh-dang-xai.3205875/",
@@ -264,6 +289,7 @@
    }
  },
  "msi-gs66-stealth-core-i7-10750h-rtx-2060-laptop": {
+   "image_url": "https://tinhte2.tinhte.vn/2020/08/5114114_Tinhte.vn_MSI_GS66Stealth_9.jpg",
    "test_date": "2020-08",
    "tester": "bk9sw",
    "review_url": "https://tinhte.vn/thread/trai-nghiem-nhanh-gs66-stealth-thiet-ke-moi-hoan-thien-tot-hon-hieu-nang-on.3176342/",
@@ -279,6 +305,7 @@
    }
  },
  "dell-precision-5550-core-i7-10750h-quadro-t1000-laptop": {
+   "image_url": "https://tinhte2.tinhte.vn/2020/08/5104406_Dell_Precision_5550-33.jpg",
    "test_date": "2020-08",
    "tester": "bk9sw",
    "review_url": "https://tinhte.vn/thread/trai-nghiem-so-precision-5550-vs-5750-cung-cpu-nhung-khac-tan-nhiet-khac-hieu-nang-rtx-3000-manh.3173338/",
@@ -287,12 +314,14 @@
    }
  },
  "dell-precision-5750-core-i7-10750h-quadro-rtx-3000-max-q-laptop": {
+   "image_url": "https://tinhte2.tinhte.vn/2020/08/5104408_Dell-Precision-5750-tinhte-14.jpg",
    "test_date": "2020-08",
    "tester": "bk9sw",
    "review_url": "https://tinhte.vn/thread/trai-nghiem-so-precision-5550-vs-5750-cung-cpu-nhung-khac-tan-nhiet-khac-hieu-nang-rtx-3000-manh.3173338/",
    "battery": {"wh": 97}
  },
  "hp-envy-15-2020-core-i7-10750h-gtx-1660-ti-laptop": {
+   "image_url": "https://tinhte2.tinhte.vn/2020/12/5247409_5233891_tinhte_hpenvy15_35.jpg",
    "test_date": "2020-12",
    "tester": "bk9sw",
    "review_url": "https://tinhte.vn/thread/chia-se-ve-chiec-envy-15-2020-cai-minh-thich-va-chua-thich-hieu-nang-va-man-hinh.3232955/",
@@ -307,6 +336,7 @@
    }
  },
  "hp-pavilion-gaming-15-ryzen-5-4600h-gtx-1650-laptop": {
+   "image_url": "https://tinhte2.tinhte.vn/2020/11/5219172_tinhte_hppaviliongaming15_22.jpg",
    "test_date": "2020-11",
    "tester": "bk9sw",
    "review_url": "https://tinhte.vn/thread/trai-nghiem-hp-pavilion-gaming-15-chay-amd-ryzen-dang-tung-xu.3219632/",
@@ -322,6 +352,7 @@
    }
  },
  "samsung-galaxy-book2-360-13-core-i7-1255u-iris-xe-laptop": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2023/01/6313155_tinhte_galaxy_book2_360_3.jpg",
    "test_date": "2023-01",
    "tester": "bk9sw",
    "review_url": "https://tinhte.vn/thread/danh-gia-samsung-galaxy-book2-360-13-laptop-cua-samsung-xai-rat-duoc.3628568/",
@@ -333,16 +364,19 @@
    }
  },
  "zephyrus-g16-ultra-9-386h-rtx-5090-160w-laptop": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/06/9043621_tinhte-huy-tren-tay-laptop-asus-ROG-Zephyrus-G16-11.jpg",
    "notes": "GB6 đa nhân 16960 là điểm tham khảo Tom's Guide (https://www.tomsguide.com/computing/gaming-laptops/asus-rog-zephyrus-g16-2026-review, bản RTX 5080, cùng Ultra 9 386H). Số cũ 9589 nhập nhầm từ PCMark 10."
  },
  "razer-blade-16-ryzen-ai-9-hx-370-rtx-5090-175w-laptop": {
    "notes": "GB6 đa nhân 15671 là điểm tham khảo Notebookcheck (https://www.notebookcheck.net/2026-Razer-Blade-16-trades-away-AMD-for-Intel-with-great-results.1303680.0.html); Tom's Hardware 16025, XDA 15531. Số cũ 8113 nhập nhầm từ PCMark 10."
  },
  "zenbook-duo-2026-ultra-9-386h-laptop": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/05/9025015_review-ASUS-Zenbook-Duo-tinhte-pnghuy-1.jpg",
    "notes": "Id cũ còn chữ 386H nhưng máy là Core Ultra X9 388H (anh xác nhận 27/11/2026). Điểm CPU/GPU từ bài Panther Lake 4125712."
  },
  "core-ultra-x9-388h-tinhte-do-laptop": {"hidden": true},
  "asus-rog-flow-z13-2025-ryzen-ai-max-plus-395-radeon-8060s-laptop": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2025/03/8660114_tinhte-huy-trai-nghiem-ASUS-ROG-Flow-Z13-2025-34.jpg",
    "test_date": "2025-03",
    "tester": "pnghuy",
    "review_url": "https://tinhte.vn/thread/trai-nghiem-asus-rog-flow-z13-2025-sieu-chip-cua-amd-danh-cho-di-dong-co-gi-dac-biet.3966435/",
@@ -353,6 +387,7 @@
    }
  },
  "tuf-a14-ryzen-7-350-radeon-8060s-laptop": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2025/11/8895474_AsusTUF-A14-10.jpg",
    "notes": "GB6 đa nhân 12693 là điểm tham khảo Tom's Guide (https://www.tomsguide.com/computing/gaming-laptops/asus-tuf-gaming-a14-2025-review, bản FA401KM Ryzen AI 7 350 + RTX 5060). Số cũ 7963 nhập nhầm từ PCMark 10. GPU RTX 5060 suy ra từ cấu hình FA401KM (chart bài ghi nhầm Radeon 8060S); id cũ còn chữ radeon-8060s."
  },
  "asus-tuf-gaming-16-2026-core-i5-14450hx-rtx-5050-85w-laptop-ref": {
@@ -376,6 +411,7 @@
   "notes": "Điểm tham khảo FA401EA (Ryzen AI Max+ 392, Radeon 8060S). MyFixGuide (https://www.myfixguide.com/asus-tuf-gaming-a14-2026-fa401ea-review/, bản 32GB): R23, CB2024, CB2026, Time Spy, Fire Strike. Moneycontrol (https://www.moneycontrol.com/technology/asus-tuf-gaming-a14-2026-review-built-for-work-ready-for-play-article-13869537.html, bản 64GB): GB6. 91mobiles (https://www.91mobiles.com/reviews/asus-tuf-gaming-a14-2026-review/): Time Spy Extreme, Fire Strike Extreme. Steel Nomad 2076 theo iLLGaming (https://illgaming.net/asus-tuf-gaming-a14-review-2026-ryzen-ai-max-392/, Performance, cắm sạc; Gadgets360 đo 1634), tạm dùng tới khi Tinh tế đo lại. GB7 theo Geekbench Browser (https://browser.geekbench.com/v7/cpu/638057), 1 mẫu, anh xác nhận chạy Windows. Procyon chờ Tinh tế đo."
  },
  "asus-tuf-gaming-a14-2026-ryzen-ai-max-plus-392-radeon-8060s-laptop": {
+  "image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/12/9150678_tinhte-huy-trai-nghiem-TUF-A14-AI-04.jpg",
   "test_date": "2026-12",
   "tester": "pnghuy",
   "review_url": "https://tinhte.vn/thread/danh-gia-tuf-a14-ai-tuf-gaming-a14-2026-ai-local-gaming-creator-chiec-may-nay-lam-duoc-het.4198210/",
@@ -398,6 +434,7 @@
   "notes": "AI local đo bằng llama.cpp, Q4_K_M, tắt MTP, VRAM cấp 32GB. Decode Qwen3.8 27B ở context 150.000 token khoảng 8 token/s. Procyon AI Text Generation chạy ONNXRuntime-DirectML 1.20.1 (GPU). Điểm CPU/3DMark ở mục -ref là số tham khảo từ web."
  },
  "msi-ge66-raider-core-i7-10750h-rtx-2070-laptop": {
+   "image_url": "https://tinhte2.tinhte.vn/2020/06/5057360_msi-gaming-tinhte3.jpg",
    "test_date": "2020-06",
    "tester": "bk9sw",
    "review_url": "https://tinhte.vn/thread/trai-nghiem-msi-ge66-raider-thiet-ke-moi-hieu-nang-tot-gia-55-trieu.3151918/",
@@ -418,8 +455,16 @@
    "notes": "R20 3237/452 là lần chạy cao nhất (chế độ Turbo + Cooler Boost), cũng là số bk9sw dùng khi so sánh ở bài MSI Bravo 15. R15 1288/177 là lần cao nhất trong 5 lần chạy ở Extreme Performance; không dùng 1319 vì chart theo chế độ trong bài bị lặp số giữa R15 và Time Spy CPU."
  },
  "msi-gp66-leopard-core-i7-10870h-rtx-3060-laptop": {
+   "image_url": "https://photo2.tinhte.vn/data/attachment-files/2021/03/5400432_tinhte_msigp66_23.jpg",
    "test_date": "2020-12",
    "tester": "bk9sw",
    "notes": "Không tìm thấy bài riêng; điểm lấy từ chart so sánh trong bài HP Envy 15 2020 (https://tinhte.vn/thread/x.3232955/). Chart bài MSI Alpha 15 có lần đo khác ở 67 W: R20 3572/442, R15 1580/184; kho giữ số không giới hạn điện như các máy khác."
- }
+ },
+ "zenbook-s-14-core-ultra-x7-laptop": {"image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/04/9002595_tinhte-huy-laptop-ASUS-Zenbook-S14-OLED-6.jpg"},
+ "macbook-air-m5-laptop": {"image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/04/8997996_tinhte-tu-unbox-macbook-air-m5-9.jpg"},
+ "strix-scar-18-2024-core-i9-14900hx-rtx-4090-175w-laptop": {"image_url": "https://photo2.tinhte.vn/data/attachment-files/2024/01/8233826_trainghiem-ROG-Strix-SCAR-18-2024-tinhte15.jpg"},
+ "asus-zenbook-14-core-ultra-5-125h-laptop": {"image_url": "https://photo2.tinhte.vn/data/attachment-files/2024/02/8260804_tren-tay-asus-zenbook-ux3405-tinhte-19.jpg"},
+ "asus-zenbook-14-ryzen-7-8840u-laptop": {"image_url": "https://photo2.tinhte.vn/data/attachment-files/2025/03/8658931_tinhte-migo-laptop-ASUS-Zenbook-14-UM3406KA-11.jpg"},
+ "vivobook-s14-radeon-890m-laptop": {"image_url": "https://photo2.tinhte.vn/data/attachment-files/2024/08/8435568_trainghiem-ASUS-vivobook-s-14-OLED_-15.jpg"},
+ "vivobook-s-15-snapdragon-x-elite-laptop": {"image_url": "https://storage-tinhte.vncdn.vn/data/attachment-files/vnetwork/2024/06/8353066_cf82e6e4378e68efd2ce4a40029a9516.jpg"}
 }
