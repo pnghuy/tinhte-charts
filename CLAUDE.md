@@ -24,6 +24,7 @@ Repo làm chart benchmark cho bài review Tinh tế. Schema JSON, cách render v
 - Web tra cứu cho member (Tinh tế Laptop Lab, repo pnghuy/PC-data-manager) đọc điểm từ `kho.json` và thông tin thêm từ `laptops.json` ở gốc repo. Khoá là id máy trong `kho.json`.
 - Mỗi lần review xong một máy mới, thêm mục cho máy đó vào `laptops.json` trong cùng PR, ít nhất `test_date` (`YYYY-MM`). Có link bài, RAM, màn hình, pin thì điền luôn (mẫu: `templates/sample-laptop-metadata.json` của PC-data-manager).
 - Máy tự đo (`measured: true`) nhưng có điểm lấy từ nguồn ngoài thì ghi thêm `"ref_scores": ["<id bài test>.<series>"]` (ví dụ `["geekbench-6.da-nhan"]`, bài một điểm dùng đuôi `.score`), kèm nguồn trong `notes`. Web sẽ gắn nhãn "tham khảo" và không tính điểm đó vào thứ hạng.
+- Ảnh không phải Tinh tế chụp, hoặc là ảnh của đời máy khác, thì ghi thêm `"image_note"` (ví dụ `"Ảnh: Razer"`, `"Ảnh bản 2026"`). Web hiện chú thích này ngay trên ảnh. Ảnh không có sẵn link trên Tinh tế thì để trong `images/`.
 - Đổi id máy trong `kho.json` thì đổi khoá tương ứng trong `laptops.json`.
 - Ngoại lệ đổi tên máy cho bài khách (chỉ ghi tên chip…) chỉ sửa file chart trong `data/`, không sửa `kho.json` hay `laptops.json`: web cho member luôn hiện tên đầy đủ.
 - Không đặt `laptops.json` trong `data/`.
