@@ -370,6 +370,8 @@
    "notes": "GB6 đa nhân 16960 là điểm tham khảo Tom's Guide (https://www.tomsguide.com/computing/gaming-laptops/asus-rog-zephyrus-g16-2026-review, bản RTX 5080, cùng Ultra 9 386H). Số cũ 9589 nhập nhầm từ PCMark 10."
  },
  "razer-blade-16-ryzen-ai-9-hx-370-rtx-5090-175w-laptop": {
+   "image_url": "https://raw.githubusercontent.com/pnghuy/tinhte-charts/main/images/razer-blade-16-2025.jpg",
+   "image_note": "Ảnh: Razer",
    "ref_scores": ["geekbench-6.da-nhan"],
    "notes": "GB6 đa nhân 15671 là điểm tham khảo Notebookcheck (https://www.notebookcheck.net/2026-Razer-Blade-16-trades-away-AMD-for-Intel-with-great-results.1303680.0.html); Tom's Hardware 16025, XDA 15531. Số cũ 8113 nhập nhầm từ PCMark 10."
  },
@@ -466,6 +468,7 @@
  },
  "zenbook-s-14-core-ultra-x7-laptop": {"image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/04/9002595_tinhte-huy-laptop-ASUS-Zenbook-S14-OLED-6.jpg"},
  "macbook-air-m5-laptop": {"image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/04/8997996_tinhte-tu-unbox-macbook-air-m5-9.jpg"},
+ "strix-scar-18-2025-core-ultra-9-275hx-rtx-5090-175w-laptop": {"image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/07/9068569_review-rog-strix-scar-18-2026-pnghuy-tinhte-38.jpg", "image_note": "Ảnh bản 2026"},
  "strix-scar-18-2024-core-i9-14900hx-rtx-4090-175w-laptop": {"image_url": "https://photo2.tinhte.vn/data/attachment-files/2024/01/8233826_trainghiem-ROG-Strix-SCAR-18-2024-tinhte15.jpg"},
  "asus-zenbook-14-core-ultra-5-125h-laptop": {"image_url": "https://photo2.tinhte.vn/data/attachment-files/2024/02/8260804_tren-tay-asus-zenbook-ux3405-tinhte-19.jpg"},
  "asus-zenbook-14-ryzen-7-8840u-laptop": {"image_url": "https://photo2.tinhte.vn/data/attachment-files/2025/03/8658931_tinhte-migo-laptop-ASUS-Zenbook-14-UM3406KA-11.jpg"},
