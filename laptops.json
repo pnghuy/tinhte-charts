@@ -85,6 +85,7 @@
    }
  },
  "zephyrus-duo-ultra-9-386h-rtx-5090-150w-laptop": {
+   "ref_scores": ["geekbench-6.da-nhan"],
    "image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/07/9053367_tinhte-huy-asus-ROG-Zephyrus-Duo-2026-20.jpg",
    "test_date": "2026-07",
    "review_url": "https://tinhte.vn/thread/danh-gia-asus-zephyrus-duo-2-man-hinh-200-trieu-ban-can-gi-o-no.4156681/",
@@ -364,10 +365,12 @@
    }
  },
  "zephyrus-g16-ultra-9-386h-rtx-5090-160w-laptop": {
+   "ref_scores": ["geekbench-6.da-nhan"],
    "image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/06/9043621_tinhte-huy-tren-tay-laptop-asus-ROG-Zephyrus-G16-11.jpg",
    "notes": "GB6 đa nhân 16960 là điểm tham khảo Tom's Guide (https://www.tomsguide.com/computing/gaming-laptops/asus-rog-zephyrus-g16-2026-review, bản RTX 5080, cùng Ultra 9 386H). Số cũ 9589 nhập nhầm từ PCMark 10."
  },
  "razer-blade-16-ryzen-ai-9-hx-370-rtx-5090-175w-laptop": {
+   "ref_scores": ["geekbench-6.da-nhan"],
    "notes": "GB6 đa nhân 15671 là điểm tham khảo Notebookcheck (https://www.notebookcheck.net/2026-Razer-Blade-16-trades-away-AMD-for-Intel-with-great-results.1303680.0.html); Tom's Hardware 16025, XDA 15531. Số cũ 8113 nhập nhầm từ PCMark 10."
  },
  "zenbook-duo-2026-ultra-9-386h-laptop": {
@@ -387,6 +390,7 @@
    }
  },
  "tuf-a14-ryzen-7-350-radeon-8060s-laptop": {
+   "ref_scores": ["geekbench-6.da-nhan"],
    "image_url": "https://photo2.tinhte.vn/data/attachment-files/2025/11/8895474_AsusTUF-A14-10.jpg",
    "notes": "GB6 đa nhân 12693 là điểm tham khảo Tom's Guide (https://www.tomsguide.com/computing/gaming-laptops/asus-tuf-gaming-a14-2025-review, bản FA401KM Ryzen AI 7 350 + RTX 5060). Số cũ 7963 nhập nhầm từ PCMark 10. GPU RTX 5060 suy ra từ cấu hình FA401KM (chart bài ghi nhầm Radeon 8060S); id cũ còn chữ radeon-8060s."
  },
