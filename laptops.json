@@ -1,5 +1,30 @@
 {
  "_note": "Thông tin thêm cho web Tinh tế Laptop Lab, khoá là id máy trong kho.json. Điểm benchmark vẫn nằm trong kho.json. Mẫu đầy đủ các trường (màn hình, pin, link bài, ảnh…): templates/sample-laptop-metadata.json trong repo pnghuy/PC-data-manager. \"hidden\": true để ẩn thẻ máy; \"show\": true để hiện thẻ cho máy chỉ có số tham khảo.",
+ "acer-predator-helios-18-ai-core-ultra-9-290hx-plus-rtx-5080-175w-laptop": {
+   "test_date": "2026-12",
+   "model": "PH18-I71",
+   "gpu_tgp_w": 175,
+   "ram": "64GB",
+   "display": {
+     "size": 18,
+     "resolution": "2560 x 1600",
+     "refresh_hz": 250,
+     "panel": "Mini-LED",
+     "brightness": 550,
+     "deltae": 1.35,
+     "contrast": "1180:1"
+   },
+   "battery": {
+     "wh": 99.9,
+     "charger_w": 400,
+     "charge_time": 125
+   },
+   "ref_scores": [
+     "3dmark-steel-nomad.score",
+     "3dmark-steel-nomad-light.score"
+   ],
+   "notes": "Đo ở chế độ Turbo + Best performance, dGPU trực tiếp (MUX). Steel Nomad và Steel Nomad Light là số tham khảo: trùng số của Notebookcheck (https://www.notebookcheck.net/NVIDIA-GeForce-RTX-5080-Laptop-Benchmarks-and-Specs.934946.0.html) và NanoReview (https://nanoreview.net/en/laptop/acer-predator-helios-18-ai-2026).\nTime Spy Graphics 22.150.\nAI local: llama.cpp, Q4_K_M, tắt MTP, 16GB VRAM, tràn một phần sang RAM.\nCinebench 2024 lặp 30 phút: 2.169 xuống 2.085 điểm, CPU giữ khoảng 98W. Steel Nomad Stress Test 98,4%, GPU giữ 174W.\nNhiệt độ tối đa: CPU 100°C, GPU 81°C. Bề mặt sau 30 phút tải nặng: giữa phím 43,5°C, WASD 38,2°C, kê tay 31°C, đáy 51,4°C.\nĐộ ồn tối đa 55,2 dB ở 15 cm (nền phòng 34 dB).\nSạc 0 → 50% mất 45 phút.\nGiới hạn công suất CPU (PL1 / PL2): Balanced 45–55W / 80–100W, Performance 55–75W / khoảng 157W, Turbo 85–115W / 157–160W."
+ },
  "acer-nitro-propanel-anv16-core-5-205h-rtx-3050-65w-laptop": {"image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/11/9139071_review-Acer-Nitro-ProPanel-ANV16-pnghuy-01.jpg", "test_date": "2026-11", "tester": "pnghuy", "ram": "16GB"},
  "asus-proart-p16-rtx-spark-n1x-laptop-ref": {
    "image_url": "https://photo2.tinhte.vn/data/attachment-files/2026/11/9134686_Review-ASUS-ProArt-P16-RTX-Spark-pnghuy-15.jpg",
