@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-04",
+ "updated": "2026-12-30",
  "note": "Kho máy so sánh của Tinhte Chart Studio. Chart Studio đọc/ghi file này qua GitHub. Sửa tay thì giữ đúng format.",
  "tests": {
   "ai-local-decode-qwen3-8-27b-qwen3-6-35b": {
@@ -13,11 +13,33 @@
    "title": "AI Local — Tốc độ Decode (Qwen3.8 27B / Qwen3.6 35B-A3B)",
    "unit": "token/s"
   },
+  "ai-local-decode-qwen4-35b": {
+   "cat": "gpu",
+   "series": [
+    "16K",
+    "65K",
+    "128K"
+   ],
+   "sub": "Q4_K_M, theo độ dài context · càng cao càng tốt",
+   "title": "AI Local — Tốc độ Decode (Qwen4 35B-A3B)",
+   "unit": "token/s"
+  },
   "ai-local-prefill-qwen3-8-27b": {
    "cat": "gpu",
    "series": null,
    "sub": "Qwen3.8 27B · xử lý prompt · càng cao càng tốt",
    "title": "AI Local — Tốc độ Prefill (Qwen3.8 27B)",
+   "unit": "token/s"
+  },
+  "ai-local-prefill-qwen4-35b": {
+   "cat": "gpu",
+   "series": [
+    "16K",
+    "65K",
+    "128K"
+   ],
+   "sub": "Q4_K_M, theo độ dài context · càng cao càng tốt",
+   "title": "AI Local — Tốc độ Prefill (Qwen4 35B-A3B)",
    "unit": "token/s"
   },
   "ai-local-toc-do-decode": {
@@ -40,6 +62,23 @@
    "title": "AI Local — Tốc độ Prefill",
    "unit": "token/s"
   },
+  "black-myth-wukong-1600p-high-dlss-quality-fg-2x": {
+   "cat": "gpu",
+   "series": null,
+   "sub": "Số càng cao càng tốt",
+   "title": "Black Myth: Wukong 1600p High + DLSS Quality + Frame Gen 2x",
+   "unit": "FPS"
+  },
+  "black-myth-wukong-high": {
+   "cat": "gpu",
+   "series": [
+    "1080p High",
+    "1600p High"
+   ],
+   "sub": "Số càng cao càng tốt",
+   "title": "Black Myth: Wukong (High, native)",
+   "unit": "FPS"
+  },
   "cinebench-r15": {
    "cat": "cpu",
    "series": [
@@ -60,6 +99,26 @@
    "title": "Cinebench R20",
    "unit": "điểm"
   },
+  "crystaldiskmark-rnd4k": {
+   "cat": "cpu",
+   "series": [
+    "Đọc",
+    "Ghi"
+   ],
+   "sub": "5 lần, 1 GiB · càng cao càng tốt",
+   "title": "CrystalDiskMark RND4K Q1T1",
+   "unit": "MB/s"
+  },
+  "crystaldiskmark-seq": {
+   "cat": "cpu",
+   "series": [
+    "Đọc",
+    "Ghi"
+   ],
+   "sub": "5 lần, 1 GiB · càng cao càng tốt",
+   "title": "CrystalDiskMark SEQ1M Q8T1",
+   "unit": "MB/s"
+  },
   "cyberpunk-2077-1080p-low-settings": {
    "cat": "gpu",
    "series": null,
@@ -74,11 +133,72 @@
    "title": "Cyberpunk 2077 1080p low settings + Frame Gen 2x",
    "unit": "FPS"
   },
+  "cyberpunk-2077-1600p-high-dlss-quality-fg-2x": {
+   "cat": "gpu",
+   "series": null,
+   "sub": "Số càng cao càng tốt",
+   "title": "Cyberpunk 2077 1600p High + DLSS Quality + Frame Gen 2x",
+   "unit": "FPS"
+  },
+  "cyberpunk-2077-high": {
+   "cat": "gpu",
+   "series": [
+    "1080p High",
+    "1600p High"
+   ],
+   "sub": "Số càng cao càng tốt",
+   "title": "Cyberpunk 2077 (High, native)",
+   "unit": "FPS"
+  },
+  "forza-horizon-5-1600p-high-dlss-quality-fg-2x": {
+   "cat": "gpu",
+   "series": null,
+   "sub": "Số càng cao càng tốt",
+   "title": "Forza Horizon 5 1600p High + DLSS Quality + Frame Gen 2x",
+   "unit": "FPS"
+  },
+  "forza-horizon-5-high": {
+   "cat": "gpu",
+   "series": [
+    "1080p High",
+    "1600p High"
+   ],
+   "sub": "Số càng cao càng tốt",
+   "title": "Forza Horizon 5 (High, native)",
+   "unit": "FPS"
+  },
+  "geekbench-7-battery": {
+   "cat": "cpu",
+   "series": [
+    "Đơn nhân",
+    "Đa nhân"
+   ],
+   "sub": "Rút sạc, chế độ Balanced · điểm càng cao càng tốt",
+   "title": "Geekbench 7 (chạy pin)",
+   "unit": "điểm"
+  },
+  "geekbench-7-gpu": {
+   "cat": "gpu",
+   "series": [
+    "OpenCL",
+    "Vulkan"
+   ],
+   "sub": "Điểm càng cao càng tốt",
+   "title": "Geekbench 7 GPU",
+   "unit": "điểm"
+  },
   "pcmark-10-applications": {
    "cat": "cpu",
    "series": null,
    "sub": "Điểm càng cao càng tốt",
    "title": "PCMark 10 Applications",
+   "unit": "điểm"
+  },
+  "procyon-ai-cv": {
+   "cat": "gpu",
+   "series": null,
+   "sub": "Điểm càng cao càng tốt",
+   "title": "UL Procyon AI Computer Vision 2.0 (GPU, TensorRT)",
    "unit": "điểm"
   },
   "procyon-ai-text-generation": {
@@ -91,6 +211,13 @@
    ],
    "sub": "Điểm càng cao càng tốt",
    "title": "UL Procyon AI Text Generation",
+   "unit": "điểm"
+  },
+  "procyon-essentials": {
+   "cat": "cpu",
+   "series": null,
+   "sub": "Điểm càng cao càng tốt",
+   "title": "Procyon Essentials",
    "unit": "điểm"
   }
  },
@@ -1813,6 +1940,121 @@
     "cinebench-r20": [
      455,
      3948
+    ]
+   },
+   "type": "laptop"
+  },
+  "acer-predator-helios-18-ai-core-ultra-9-290hx-plus-rtx-5080-175w-laptop": {
+   "cpu": "Core Ultra 9 290HX Plus",
+   "gpu": "RTX 5080 175W",
+   "measured": true,
+   "name": "Acer Predator Helios 18 AI",
+   "scores": {
+    "cinebench-2026": [
+     568,
+     7116
+    ],
+    "cinebench-2024": [
+     138,
+     2169
+    ],
+    "geekbench-7": [
+     2580,
+     21100
+    ],
+    "geekbench-7-battery": [
+     1920,
+     12800
+    ],
+    "geekbench-6": [
+     3240,
+     21400
+    ],
+    "geekbench-7-gpu": [
+     196000,
+     172000
+    ],
+    "crystaldiskmark-seq": [
+     13450,
+     9850
+    ],
+    "crystaldiskmark-rnd4k": [
+     92,
+     295
+    ],
+    "3dmark-time-spy": [
+     20798
+    ],
+    "3dmark-steel-nomad": [
+     5181
+    ],
+    "3dmark-steel-nomad-light": [
+     25580
+    ],
+    "3dmark-port-royal": [
+     14944
+    ],
+    "3dmark-time-spy-extreme": [
+     11000
+    ],
+    "3dmark-fire-strike-extreme": [
+     26800
+    ],
+    "3dmark-fire-strike-ultra": [
+     14650
+    ],
+    "procyon-office": [
+     8950
+    ],
+    "procyon-photo": [
+     10450
+    ],
+    "procyon-essentials": [
+     7820
+    ],
+    "procyon-ai-cv": [
+     1890
+    ],
+    "procyon-battery": [
+     225
+    ],
+    "ai-local-prefill-qwen3-8-27b": [
+     310
+    ],
+    "ai-local-decode-qwen3-8-27b-qwen3-6-35b": [
+     14.5,
+     26.8
+    ],
+    "ai-local-prefill-qwen4-35b": [
+     468.5,
+     385.5,
+     370.1
+    ],
+    "ai-local-decode-qwen4-35b": [
+     61.6,
+     26.4,
+     25.9
+    ],
+    "cyberpunk-2077-high": [
+     168,
+     114
+    ],
+    "cyberpunk-2077-1600p-high-dlss-quality-fg-2x": [
+     185
+    ],
+    "black-myth-wukong-high": [
+     132,
+     94
+    ],
+    "black-myth-wukong-1600p-high-dlss-quality-fg-2x": [
+     162
+    ],
+    "forza-horizon-5-high": [
+     264,
+     218
+    ],
+    "forza-horizon-5-1600p-high-dlss-quality-fg-2x": [
+     295
     ]
    },
    "type": "laptop"
